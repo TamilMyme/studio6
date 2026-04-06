@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Studio 6 Family Spa — Premium family spa experience in Coimbatore. Hair, skin, bridal, spa & grooming." />
+  <title>Studio 6 Family Spa | Coimbatore</title>
+  <!-- Fonts: Playfair for elegance, Poppins for UI -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preload" href="assets/logo.png" as="image" type="image/png" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Scroll progress (visual feedback while scrolling) -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Sticky navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Studio 6 Family Spa home">
+        <img
+          src="assets/logo.png"
+          alt=""
+          class="logo-img"
+          width="140"
+          height="140"
+          decoding="async"
+          fetchpriority="high"
+        />
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link" data-nav-section="home">Home</a></li>
+          <li><a href="#services" class="nav-link" data-nav-section="services">Services</a></li>
+          <li><a href="#gallery" class="nav-link" data-nav-section="gallery">Gallery</a></li>
+          <li><a href="#about" class="nav-link" data-nav-section="about">About</a></li>
+          <li><a href="#testimonials" class="nav-link" data-nav-section="testimonials">Reviews</a></li>
+          <li><a href="#contact" class="nav-link nav-link--cta" data-nav-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero: full viewport, overlay, CTAs -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-bg" role="img" aria-label="Luxury spa interior atmosphere"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <div class="hero-brand reveal" data-reveal data-reveal-type="scale">
+          <img src="assets/logo.png" alt="" class="hero-logo" width="180" height="180" decoding="async" />
+        </div>
+        <p class="hero-eyebrow reveal" data-reveal data-reveal-delay="80">Coimbatore</p>
+        <h1 class="hero-title reveal" data-reveal data-reveal-delay="120" id="hero-heading">
+          Snip Happens,<br /><span class="hero-title-accent">Style Follows</span>
+        </h1>
+        <p class="hero-sub reveal" data-reveal data-reveal-delay="180">Premium Family Spa Experience in Coimbatore</p>
+        <div class="hero-actions reveal" data-reveal data-reveal-delay="240">
+          <a href="https://wa.me/917339039323?text=Hi%20Studio%206%2C%20I%20want%20to%20book%20a%20consultation" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Book via WhatsApp</a>
+          <a href="#services" class="btn btn--outline">View Services</a>
+        </div>
+      </div>
+      <a href="#services" class="hero-scroll" aria-label="Scroll to services">
+        <span class="hero-scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <header class="section-header reveal" data-reveal>
+          <p class="section-eyebrow">What we offer</p>
+          <h2 class="section-title" id="services-heading">Curated Services</h2>
+          <p class="section-desc">Tailored treatments for every member of your family — no prices listed online; we’ll discuss your needs when you book.</p>
+        </header>
+
+        <div class="services-grid">
+          <article class="service-card reveal" data-reveal data-reveal-delay="0">
+            <div class="service-card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80" alt="" class="service-card-img" loading="lazy" width="800" height="600" />
+            </div>
+            <div class="service-card-body">
+              <span class="service-card-icon" aria-hidden="true">✂</span>
+              <h3 class="service-card-title">Hair Services</h3>
+              <p class="service-card-text">Cuts, colour, styling & treatments for all ages.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-reveal data-reveal-delay="80">
+            <div class="service-card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80" alt="" class="service-card-img" loading="lazy" width="800" height="600" />
+            </div>
+            <div class="service-card-body">
+              <span class="service-card-icon" aria-hidden="true">◇</span>
+              <h3 class="service-card-title">Skin Care</h3>
+              <p class="service-card-text">Facials, glow rituals & personalised skin routines.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-reveal data-reveal-delay="160">
+            <div class="service-card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=800&q=80" alt="" class="service-card-img" loading="lazy" width="800" height="600" />
+            </div>
+            <div class="service-card-body">
+              <span class="service-card-icon" aria-hidden="true">✦</span>
+              <h3 class="service-card-title">Bridal Makeup</h3>
+              <p class="service-card-text">Timeless looks for your big day & celebrations.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-reveal data-reveal-delay="240">
+            <div class="service-card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=80" alt="" class="service-card-img" loading="lazy" width="800" height="600" />
+            </div>
+            <div class="service-card-body">
+              <span class="service-card-icon" aria-hidden="true">◎</span>
+              <h3 class="service-card-title">Spa &amp; Relaxation</h3>
+              <p class="service-card-text">Massages &amp; unwind rituals in a calm setting.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-reveal data-reveal-delay="320">
+            <div class="service-card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=80" alt="" class="service-card-img" loading="lazy" width="800" height="600" />
+            </div>
+            <div class="service-card-body">
+              <span class="service-card-icon" aria-hidden="true">◆</span>
+              <h3 class="service-card-title">Grooming</h3>
+              <p class="service-card-text">Beard, shave &amp; polish — refined, never rushed.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery: masonry + lightbox -->
+    <section class="section gallery-section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <header class="section-header reveal" data-reveal>
+          <p class="section-eyebrow">Portfolio</p>
+          <h2 class="section-title" id="gallery-heading">Gallery</h2>
+          <p class="section-desc">A glimpse of our space and craft — tap any image to view larger.</p>
+        </header>
+      </div>
+
+      <div class="gallery-masonry container-wide reveal" data-reveal id="gallery-grid">
+        <button type="button" class="gallery-item" data-lightbox="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1600&q=85" data-caption="Salon interior">
+          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=600&q=80" alt="Luxury salon interior with styling chairs" loading="lazy" width="600" height="800" />
+        </button>
+        <button type="button" class="gallery-item" data-lightbox="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1600&q=85" data-caption="Hair styling">
+          <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=600&q=80" alt="Professional hair styling" loading="lazy" width="600" height="450" />
+        </button>
+        <button type="button" class="gallery-item" data-lightbox="https://images.pexels.com/photos/5069430/pexels-photo-5069430.jpeg?auto=compress&cs=tinysrgb&w=1600" data-caption="Spa atmosphere">
+          <img src="https://images.pexels.com/photos/5069430/pexels-photo-5069430.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Spa treatment room" loading="lazy" width="600" height="750" />
+        </button>
+        <button type="button" class="gallery-item" data-lightbox="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=1600&q=85" data-caption="Bridal beauty">
+          <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=600&q=80" alt="Bridal makeup preparation" loading="lazy" width="600" height="900" />
+        </button>
+        <button type="button" class="gallery-item" data-lightbox="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=1600&q=85" data-caption="Facial care">
+          <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=600&q=80" alt="Facial treatment" loading="lazy" width="600" height="700" />
+        </button>
+        <button type="button" class="gallery-item" data-lightbox="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=1600" data-caption="Beauty salon">
+          <img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Beauty salon workspace" loading="lazy" width="600" height="500" />
+        </button>
+        <button type="button" class="gallery-item" data-lightbox="https://images.unsplash.com/photo-1522337660859-02fbefad4706?auto=format&fit=crop&w=1600&q=85" data-caption="Hair colour">
+          <img src="https://images.unsplash.com/photo-1522337660859-02fbefad4706?auto=format&fit=crop&w=600&q=80" alt="Hair colouring session" loading="lazy" width="600" height="720" />
+        </button>
+        <button type="button" class="gallery-item" data-lightbox="https://images.unsplash.com/photo-1519824145371-296894a0daa9?auto=format&fit=crop&w=1600&q=85" data-caption="Relaxation">
+          <img src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?auto=format&fit=crop&w=600&q=80" alt="Spa relaxation" loading="lazy" width="600" height="600" />
+        </button>
+        <button type="button" class="gallery-item" data-lightbox="https://images.pexels.com/photos/3065209/pexels-photo-3065209.jpeg?auto=compress&cs=tinysrgb&w=1600" data-caption="Salon details">
+          <img src="https://images.pexels.com/photos/3065209/pexels-photo-3065209.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Salon tools and mirror" loading="lazy" width="600" height="850" />
+        </button>
+      </div>
+    </section>
+
+    <!-- Lightbox modal -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+      <figure class="lightbox-inner">
+        <img src="" alt="" class="lightbox-img" id="lightbox-img" />
+        <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
+      </figure>
+    </div>
+
+    <!-- About -->
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-visual reveal" data-reveal data-reveal-type="left">
+          <div class="about-frame">
+            <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=900&q=80" alt="Elegant spa interior detail" class="about-img" loading="lazy" width="900" height="1100" />
+          </div>
+        </div>
+        <div class="about-copy">
+          <header class="section-header section-header--left reveal" data-reveal>
+            <p class="section-eyebrow">Our story</p>
+            <h2 class="section-title" id="about-heading">Studio 6 Family Spa</h2>
+          </header>
+          <p class="about-lead reveal" data-reveal>
+            We blend urban sophistication with warm, family-friendly care — so everyone leaves looking sharp and feeling renewed.
+          </p>
+          <ul class="about-highlights">
+            <li class="about-highlight reveal" data-reveal>
+              <span class="about-highlight-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L15 8L22 9L17 14L18 21L12 18L6 21L7 14L2 9L9 8L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <strong>Professional stylists</strong>
+                <span>Trained artists who listen first — then create your look.</span>
+              </div>
+            </li>
+            <li class="about-highlight reveal" data-reveal>
+              <span class="about-highlight-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="1.5"/><path d="M8 12L11 15L16 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </span>
+              <div>
+                <strong>Premium products</strong>
+                <span>Trusted brands chosen for results you can see and feel.</span>
+              </div>
+            </li>
+            <li class="about-highlight reveal" data-reveal>
+              <span class="about-highlight-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 12H8L10 6L14 18L16 12H20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <strong>Hygienic environment</strong>
+                <span>Sanitised tools, fresh linens, and spotless stations — always.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <header class="section-header reveal" data-reveal>
+          <p class="section-eyebrow">Kind words</p>
+          <h2 class="section-title" id="testimonials-heading">Testimonials</h2>
+        </header>
+
+        <div class="testimonial-slider reveal" data-reveal>
+          <button type="button" class="testimonial-nav testimonial-nav--prev" id="testimonial-prev" aria-label="Previous review">‹</button>
+          <div class="testimonial-viewport">
+            <div class="testimonial-track" id="testimonial-track">
+              <blockquote class="testimonial-card">
+                <p class="testimonial-quote">“The ambience is premium and the team actually cares. My whole family books here now.”</p>
+                <footer class="testimonial-meta">
+                  <span class="testimonial-name">Priya R.</span>
+                  <span class="testimonial-role">Karunya Nagar</span>
+                </footer>
+              </blockquote>
+              <blockquote class="testimonial-card">
+                <p class="testimonial-quote">“Bridal makeup was flawless — natural glow, lasted all day. Highly recommend Studio 6.”</p>
+                <footer class="testimonial-meta">
+                  <span class="testimonial-name">Ananya S.</span>
+                  <span class="testimonial-role">Coimbatore</span>
+                </footer>
+              </blockquote>
+              <blockquote class="testimonial-card">
+                <p class="testimonial-quote">“Clean, professional, and on time. Best haircut I’ve had in the city.”</p>
+                <footer class="testimonial-meta">
+                  <span class="testimonial-name">Karthik M.</span>
+                  <span class="testimonial-role">Regular guest</span>
+                </footer>
+              </blockquote>
+            </div>
+          </div>
+          <button type="button" class="testimonial-nav testimonial-nav--next" id="testimonial-next" aria-label="Next review">›</button>
+        </div>
+        <div class="testimonial-dots" id="testimonial-dots" role="tablist" aria-label="Choose testimonial"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <header class="section-header reveal" data-reveal>
+          <p class="section-eyebrow">Visit us</p>
+          <h2 class="section-title" id="contact-heading">Contact</h2>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal" data-reveal>
+            <h3 class="contact-card-title">Address</h3>
+            <p class="contact-text">
+              Karunya Welfare Society, Near Indian Oil Petrol Bunk,<br />
+              Karunya Nagar, Coimbatore — 641114
+            </p>
+            <a href="https://share.google/w12bcpWxbooUE8531" class="contact-link" target="_blank" rel="noopener noreferrer">Open in Google Maps →</a>
+
+            <h3 class="contact-card-title contact-card-title--spaced">Phone</h3>
+            <p class="contact-text">
+              <a href="tel:+917339039323" class="contact-phone">73390 39323</a>
+            </p>
+
+            <h3 class="contact-card-title contact-card-title--spaced">Instagram</h3>
+            <p class="contact-text">
+              <a href="https://www.instagram.com/studio6familyspa/" class="contact-link" target="_blank" rel="noopener noreferrer">@studio6familyspa</a>
+            </p>
+          </div>
+
+          <div class="contact-map reveal" data-reveal>
+            <iframe
+              title="Studio 6 Family Spa location on Google Maps"
+              class="map-iframe"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Karunya+Nagar+Coimbatore+641114+India&output=embed"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Studio 6 Family Spa" class="footer-logo" width="100" height="100" decoding="async" loading="lazy" />
+        <p class="footer-tagline">Premium family spa &amp; salon — Coimbatore.</p>
+      </div>
+      <div class="footer-links">
+        <h4 class="footer-heading">Quick links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4 class="footer-heading">Follow</h4>
+        <ul class="social-list">
+          <li>
+            <a href="https://www.instagram.com/studio6familyspa/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://wa.me/917339039323?text=Hi%20Studio%206%2C%20I%20want%20to%20book%20a%20consultation" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.881 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="year"></span> Studio 6 Family Spa. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/917339039323?text=Hi%20Studio%206%2C%20I%20want%20to%20book%20a%20consultation" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Book on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.881 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
